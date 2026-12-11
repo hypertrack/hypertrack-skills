@@ -83,8 +83,6 @@ Before writing the code for a task, fetch its page:
 
 Read `references/testing.md`. It covers what you can check yourself (the build, the API, webhook delivery), the device test a person has to run, and the traps that make a working integration look broken. Don't report the integration as done until the device test passes, or until you've told the user exactly which device steps remain.
 
-The read-only HyperTrack MCP server (`https://hypertrack.com/docs/mcp-server.md`) is useful for inspecting live orders, workers, and order webhooks if the user has it connected.
-
 ### 5. Go live
 
 Check before launch:
