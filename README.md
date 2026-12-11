@@ -33,7 +33,7 @@ Tell your agent what you need:
 
 The agent inspects your repo first, settles the integration decisions with you, then implements and verifies.
 
-To let the agent check its work against your account, export `HYPERTRACK_ACCOUNT_ID` and `HYPERTRACK_SECRET_KEY` (Setup page in the dashboard) in its environment, or connect the read-only [HyperTrack MCP server](https://hypertrack.com/docs/mcp-server).
+To let the agent check its work against your account, export `HYPERTRACK_ACCOUNT_ID` and `HYPERTRACK_SECRET_KEY` (Setup page in the dashboard) in its environment.
 
 ## Skill structure
 

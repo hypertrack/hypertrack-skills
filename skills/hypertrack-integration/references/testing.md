@@ -19,7 +19,7 @@ curl -sS -u "$AUTH" "$API/orders/agent-test-1/webhooks"   # what HyperTrack sent
 curl -sS -u "$AUTH" -X POST "$API/orders/agent-test-1/complete"   # always end test orders
 ```
 
-Better still, run the backend's own code path that tracks orders, then inspect the result with the calls above. With the HyperTrack MCP server connected, its `get_order` and `get_order_webhooks` tools do the same reads.
+Better still, run the backend's own code path that tracks orders, then inspect the result with the calls above.
 
 Webhook signature: replay a captured raw body to your endpoint with the right signature (expect 2xx) and a wrong one (expect it rejected). The expected signature:
 
